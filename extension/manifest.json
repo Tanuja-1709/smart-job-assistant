@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+
+  "name": "Smart Job Assistant",
+
+  "version": "1.0",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "https://*.naukri.com/*",
+    "https://*.linkedin.com/*",
+    "https://*.indeed.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.naukri.com/*",
+        "https://*.linkedin.com/*",
+         "https://*.indeed.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

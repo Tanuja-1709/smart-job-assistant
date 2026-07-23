@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+numpy
+scikit-learn
+joblib
+PyPDF2
+python-multipart
+nltk
+spacy
+pydantic
+python-dotenv

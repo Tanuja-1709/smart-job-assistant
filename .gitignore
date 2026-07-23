@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Node
+node_modules/
+npm-debug.log
+
+# Vite
+dashboard/node_modules/
+dashboard/dist/
+
+# Python virtual environments
+backend/venv/
+backend/.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded resumes
+*.pdf
+*.docx
+*.doc
+
+# Logs
+*.log
