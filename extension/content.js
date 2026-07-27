@@ -533,15 +533,16 @@ function processRecommendation(job, data, info) {
     job.querySelectorAll(".smart-job-badge").forEach(e => e.remove());
 
     // Hide experienced jobs
-    if (!data.fresher_friendly) {
-        job.style.display = "none";
-        return;
-    }
+    if (!data.fresher_friendly || data.match_score < 60) {
 
-    // Hide poor matches
-    if (data.match_score < 60) {
-        job.style.display = "none";
-        return;
+        job.style.opacity = "0.55";
+        job.style.filter = "grayscale(70%)";
+
+    } else {
+
+        job.style.opacity = "1";
+        job.style.filter = "none";
+
     }
 
     //--------------------------------------------------------
